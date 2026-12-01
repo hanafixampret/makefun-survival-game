@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall — Survive the Long Night</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0a0e18; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #game { display: block; touch-action: none; background: #1a2416; cursor: crosshair; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Emberfall: a survival game. Gather wood, stone and berries by day, build a campfire, survive the wolves at night"></canvas>
+<p id="status" role="status" aria-live="polite">Emberfall — survive five nights in the clearing.</p>
+<script type="module" src="./src/main.js"></script>
+<noscript>Emberfall needs JavaScript to play.</noscript>
+</body>
+</html>
